@@ -1,0 +1,231 @@
+  
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #d9de7a;
+            color: #040404;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 35px 20px;
+            
+        }
+
+        header {
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #777;
+        }
+
+        /* Dashboard */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+            
+
+        }
+
+        .stat-card {
+            background: rgb(238, 238, 231);
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #eee;
+        }
+
+        .stat-card h2 {
+            font-size: 28px;
+            margin-top: 10px;
+        }
+
+        .stat-card p {
+            color: #090202;
+        }
+
+        /* Task Form */
+
+        .task-form {
+            background: rgb(216, 174, 68);
+            padding: 22px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid #eee;
+        }
+
+        .task-form h2 {
+            margin-bottom: 18px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        input, select {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            outline: none;
+            width: 100%;
+            min-width: 0;
+        }
+
+        input:focus, select:focus {
+            border-color: #555;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 7px;
+            padding: 12px 18px;
+            background: #222;
+            color: white;
+            font-weight: bold;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        /* Search and Filters */
+
+        .toolbar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .filters {
+            display: flex;
+            gap: 8px;
+        }
+
+        .filters button {
+            background: white;
+            color: #555;
+            border: 1px solid #ddd;
+        }
+
+        .filters button.active {
+            background: #222;
+            color: white;
+        }
+
+        /* Task List */
+
+        .task-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .task {
+            background: white;
+            padding: 18px;
+            border-radius: 10px;
+            border: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .task-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .task-info h3 {
+            font-size: 16px;
+            margin-bottom: 7px;
+            overflow-wrap: anywhere;
+        }
+
+        .task-info p {
+            font-size: 13px;
+            color: #777;
+        }
+
+        .completed h3 {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .priority {
+            font-size: 12px;
+            padding: 5px 9px;
+            border-radius: 20px;
+            background: #eee;
+        }
+
+        .high { color: #d33; background: #ffe5e5; }
+        .medium { color: #ad7600; background: #fff2d5; }
+        .low { color: #16834a; background: #dcf8e8; }
+
+        .actions {
+            display: flex;
+            gap: 7px;
+        }
+
+        .actions button {
+            padding: 9px 11px;
+        }
+
+        .edit {
+            background: #e8e8e8;
+            color: #222;
+        }
+
+        .delete {
+            background: #ffe5e5;
+            color: #d33;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            background: white;
+            border-radius: 10px;
+        }
+
+        @media(max-width: 650px) {
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row, .toolbar {
+                flex-direction: column;
+            }
+
+            .filters {
+                flex-wrap: wrap;
+            }
+
+            .task {
+                flex-wrap: wrap;
+            }
+
+            .actions {
+                width: 100%;
+            }
+        }
+  
