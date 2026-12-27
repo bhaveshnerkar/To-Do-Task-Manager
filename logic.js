@@ -1,4 +1,4 @@
-
+857
 
     // Get HTML elements
     const taskForm = document.getElementById("taskForm");
@@ -37,8 +37,7 @@
 
     // Add or edit task
     taskForm.addEventListener("submit", function(event) {
-
-        event.preventDefault();
+876\a07        event.preventDefault();
 
         const title = taskInput.value.trim();
 
