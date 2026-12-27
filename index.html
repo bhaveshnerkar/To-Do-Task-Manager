@@ -11,10 +11,15 @@
 
 <body>
 
+    <video id="bg-video" autoplay muted loop playsinline>
+  <source src="D:\To-Do-Task-Manager\309175_medium.mp4" type="video/mp4">
+</video>
+
+
 <div class="container">
 <!-- Header -->
     <header>
-        <h1>TaskFlow.</h1>
+        <img src="D:\To-Do-Task-Manager\Gemini_Generated_Image_3f4d42511b5c9605.png" alt="TaskFlow Logo" style="height: 100px; width: 100px;">
         <p>Organize your work. Focus on what matters.</p>
     </header>
 
@@ -23,17 +28,17 @@
 
         <div class="stat-card">
             <p>Total Tasks</p>
-            <h2 id="totalTasks">0</h2>
+            <h2 id="totalTasks" style="color: #170d01;">0</h2>
         </div>
 
         <div class="stat-card">
             <p>Pending Tasks</p>
-            <h2 id="pendingTasks">0</h2>
+            <h2 id="pendingTasks" style="color: #170d01;">0</h2>
         </div>
 
         <div class="stat-card">
             <p>Completed Tasks</p>
-            <h2 id="completedTasks">0</h2>
+            <h2 id="completedTasks" style="color: #170d01;">0</h2>
         </div>
 
     </section>
@@ -41,7 +46,7 @@
 <!-- Add Task -->
     <section class="task-form">
 
-        <h2 id="formTitle">Add New Task</h2>
+        <h2 id="formTitle" style="color: #170d01;">Add New Task</h2>
 <!-- Task Form -->
         <form id="taskForm">
 
